@@ -1,2 +1,3 @@
-# prime-smart-home-thb7
-Automated issue comment bot repository
+# Prime Smart Home Thb7
+
+Automated issue comment bot repository.
